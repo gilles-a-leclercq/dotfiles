@@ -1,0 +1,5 @@
+# gilles-a-leclercq/dotfiles
+target/
+*.bak
+.vscode/
+.cache/
